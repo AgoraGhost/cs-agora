@@ -88,9 +88,9 @@
     "fileHash": "sha256-fa471622680457338da00a353db33a1e22276f7d3354133e0e1ad43230c435ac"
   },
   {
-    "url": "https://raw.githubusercontent.com/AgoraGhost/cs-agora/builds/Anizium2.cs3",
+    "url": "https://raw.githubusercontent.com/AgoraGhost/cs-agora/builds/Anizium3.cs3",
     "status": 1,
-    "version": 32,
+    "version": 33,
     "name": "Anizium",
     "internalName": "Anizium",
     "authors": [
