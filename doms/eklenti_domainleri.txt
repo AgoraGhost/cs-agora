@@ -22,7 +22,7 @@
 |DiziPal:https://dizipal2169.com
 |DiziPalOrijinal:https://dizipal1611.com
 |DiziPod:https://dizipod.com
-|Dizilla:https://dizilla.la
+|Dizilla:https://dizilla.so
 |DiziYo:https://www.diziyo.so:443
 |DiziYou:https://www.diziyou.one
 |DMax:https://www.dmax.com.tr
